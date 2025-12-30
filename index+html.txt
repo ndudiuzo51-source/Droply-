@@ -1,0 +1,158 @@
+index html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Droply | Fast Delivery</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #222;
+    }
+    header {
+      background: #0b3cff;
+      padding: 15px 20px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: white;
+    }
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #555;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 30px;
+      background: #0b3cff;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    .section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      color: #0b3cff;
+    }
+    .track-box {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+    input {
+      padding: 12px;
+      width: 80%;
+      max-width: 300px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+    }
+    footer {
+      background: #0b3cff;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Droply</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#track">Track</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Fast & Reliable Delivery Across Nigeria</h2>
+  <p>We deliver parcels, documents & interstate packages with speed and care.</p>
+  <a href="https://forms.gle/YOUR_GOOGLE_FORM_LINK" class="btn">Place Order</a>
+</section>
+
+<section class="section" id="services">
+  <h2 style="text-align:center;">Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Same-Day Delivery</h3>
+      <p>Quick delivery within your city.</p>
+    </div>
+    <div class="card">
+      <h3>Interstate Delivery</h3>
+      <p>Safe nationwide delivery across Nigeria.</p>
+    </div>
+    <div class="card">
+      <h3>Express Service</h3>
+      <p>Urgent packages delivered fast.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="track">
+  <h2 style="text-align:center;">Track Your Package</h2>
+  <div class="track-box">
+    <p>Enter your tracking code</p>
+    <input type="text" placeholder="e.g DROP12345"/>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2 style="text-align:center;">Contact Us</h2>
+  <p style="text-align:center;">
+    📞 Phone / WhatsApp: +234 XXX XXX XXXX <br><br>
+    📧 Email: droplydelivery@gmail.com
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 Droply Delivery. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
